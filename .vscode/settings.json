@@ -1,0 +1,20 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\Keerthan\\AppData\\Local\\Programs\\Python\\Python39\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}",
+        "${workspaceFolder}/src"
+    ],
+    "python.analysis.autoSearchPaths": true,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true
+    },
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": false,
+    "python.linting.flake8Enabled": true,
+    "python.formatting.provider": "black",
+    "editor.formatOnSave": true,
+    "python.analysis.autoImportCompletions": true,
+    "python.terminal.executeInFileDir": true
+}

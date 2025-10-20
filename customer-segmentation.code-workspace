@@ -1,0 +1,17 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "python.defaultInterpreterPath": "C:\\Users\\Keerthan\\AppData\\Local\\Programs\\Python\\Python39\\python.exe",
+        "python.analysis.extraPaths": [
+            "${workspaceFolder}",
+            "${workspaceFolder}/src"
+        ],
+        "python.analysis.autoSearchPaths": true,
+        "python.terminal.executeInFileDir": true,
+        "python.terminal.activateEnvironment": true
+    }
+}
